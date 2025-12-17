@@ -1,0 +1,63 @@
+{
+  "model": "Kiracı",
+  "steps": [
+    {
+      "id": 1,
+      "title": "Hedefin ne?",
+      "description": "Uzlaşmak mı, süre kazanmak mı, hukuki süreç öncesi hazırlık mı?",
+      "options": [
+        "Uzlaşma",
+        "Süre kazanma",
+        "Hazırlık"
+      ],
+      "links": []
+    },
+    {
+      "id": 2,
+      "title": "Sözleşme bilgileri",
+      "description": "Başlangıç tarihi, mevcut kira, yenileme tarihi, depozito notu.",
+      "options": [
+        "Devam"
+      ],
+      "links": []
+    },
+    {
+      "id": 3,
+      "title": "Artış hesabı",
+      "description": "Yasal sınır ve pratik pazarlık aralığı. (Bilgilendirme amaçlıdır.)",
+      "options": [
+        "Devam"
+      ],
+      "links": []
+    },
+    {
+      "id": 4,
+      "title": "Pazarlık stratejisi",
+      "description": "Ev sahibine nasıl yaklaşmalı? 3 farklı ton: yumuşak / net / resmi.",
+      "options": [
+        "Yumuşak",
+        "Net",
+        "Resmi"
+      ],
+      "links": []
+    },
+    {
+      "id": 5,
+      "title": "Mesaj şablonları",
+      "description": "WhatsApp/e-posta için kopyala-yapıştır metinler.",
+      "options": [
+        "Kopyala"
+      ],
+      "links": []
+    },
+    {
+      "id": 6,
+      "title": "Dosya paketi (Premium)",
+      "description": "Belgeler checklist’i + olay özeti + başvuru metinleri.",
+      "options": [
+        "İndir"
+      ],
+      "links": []
+    }
+  ]
+}

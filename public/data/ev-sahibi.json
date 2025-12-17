@@ -1,0 +1,63 @@
+{
+  "model": "Ev Sahibi",
+  "steps": [
+    {
+      "id": 1,
+      "title": "Hedefin ne?",
+      "description": "Kiracı ile uzlaşma mı, revize teklif mi, resmi bildirim mi?",
+      "options": [
+        "Uzlaşma",
+        "Revize teklif",
+        "Resmi bildirim"
+      ],
+      "links": []
+    },
+    {
+      "id": 2,
+      "title": "Sözleşme bilgileri",
+      "description": "Sözleşme başlangıcı, mevcut kira, yenileme dönemi.",
+      "options": [
+        "Devam"
+      ],
+      "links": []
+    },
+    {
+      "id": 3,
+      "title": "Artış hesabı ve teklif",
+      "description": "Yasal sınır + piyasa yaklaşımı + makul teklif önerisi.",
+      "options": [
+        "Devam"
+      ],
+      "links": []
+    },
+    {
+      "id": 4,
+      "title": "İletişim dili seç",
+      "description": "Kırmadan net ol: 3 iletişim stili.",
+      "options": [
+        "Sakin",
+        "Net",
+        "Resmi"
+      ],
+      "links": []
+    },
+    {
+      "id": 5,
+      "title": "Mesaj/teklif şablonları",
+      "description": "Kiracıya gönderilecek mesajlar ve kısa açıklamalar.",
+      "options": [
+        "Kopyala"
+      ],
+      "links": []
+    },
+    {
+      "id": 6,
+      "title": "Dosya paketi (Premium)",
+      "description": "Belge checklist’i + tutanak/ekler + başvuru metinleri.",
+      "options": [
+        "İndir"
+      ],
+      "links": []
+    }
+  ]
+}
